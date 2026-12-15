@@ -25,3 +25,7 @@ Execute `node test.mjs`. Para testar uma hipótese, altere os valores de um dos 
 - **review** monta uma fila com três vagas. Troque o intervalo de C de sete para oito dias e compare a ordem.
 
 The search example uses a hand-built bilingual vocabulary. It cannot infer new synonyms. The answer checker deliberately misses negation. Neither result is a measure of model quality.
+
+## License / Licença
+
+[MIT](LICENSE) · Copyright (c) 2026 Josemar Araújo
